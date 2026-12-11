@@ -7,7 +7,7 @@ description = "Deterministic no_std 8x8 Minesweeper state machine for reinforcem
 repository = "https://github.com/jpeckenpaugh/ldlt-mines"
 documentation = "https://docs.rs/ldlt-mines"
 readme = "README.md"
-keywords = ["minesweeper", "reinforcement-learning", "no_std", "bitboard", "deterministic"]
+keywords = ["minesweeper", "reinforcement", "no_std", "bitboard", "deterministic"]
 categories = ["game-engines", "no-std", "science"]
 include = [
     "src/**/*.rs",
